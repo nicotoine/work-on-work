@@ -29,7 +29,7 @@ const jsonLd = {
       priceRange: "$$",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "37 chemin de Chaingy, Maison médicale",
+        streetAddress: "39 chemin de Chaingy, Maison médicale",
         addressLocality: "Saint-Jean-de-la-Ruelle",
         postalCode: "45140",
         addressRegion: "Centre-Val de Loire",

@@ -41,7 +41,7 @@ export default function MentionsLegales() {
                 <strong>Annick Chaline Devos</strong>, psychologue du travail
               </li>
               <li>
-                Cabinet — Maison médicale, 37 chemin de Chaingy, 45140
+                Cabinet — Maison médicale, 39 chemin de Chaingy, 45140
                 Saint-Jean-de-la-Ruelle
               </li>
               <li>
